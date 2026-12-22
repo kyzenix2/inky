@@ -1,5 +1,5 @@
 /* =========================================================
-   INKY ($INKY) - Ink Chain site config
+   Inky ($INKY) - Ink Chain site config
    To go live, edit ONLY this file:
      - CA:     set to the Ink Chain token address, e.g. "0x..."  (keep "TBA" until launch)
      - X_URL:  official X account URL   (leave "" to keep hidden)
@@ -7,7 +7,7 @@
    Explorer / DexScreener links switch to the token automatically once CA is a valid 0x address.
    ========================================================= */
 window.INKY_CONFIG = {
-  NAME: "INKY",
+  NAME: "Inky",
   TICKER: "INKY",
   CHAIN: "Ink",
   CHAIN_ID: 57073,
