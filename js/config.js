@@ -12,8 +12,8 @@ window.INKY_CONFIG = {
   CHAIN: "Ink",
   CHAIN_ID: 57073,
 
-  CA: "TBA",
-  X_URL: "",
+  CA: "0x5b4a505c5cd2122c7baafb98d36506ab067e8e50",
+  X_URL: "https://x.com/inky_on_X",
   TG_URL: "",
 
   // Ink Chain links
