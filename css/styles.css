@@ -321,3 +321,8 @@ input[type=range]{width:100%;accent-color:var(--violet)}
   .hero-sticker{width:78px;height:78px;top:26%}
   .eyebrow{font-size:.68rem;padding:6px 11px;gap:7px}
 }
+@media (max-width:640px){
+  .hero-emblem{display:none}
+  .hero-sticker{width:64px;height:64px;right:4%;top:auto;bottom:8%}
+  .sticker-ring text{font-size:12px}
+}
