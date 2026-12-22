@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>INKY ($INKY) | The Memecoin Made of Pure Ink on Ink Chain</title>
+  <meta name="description" content="INKY ($INKY) - the memecoin made of pure ink. Splash. Create. Moon. Community driven, 100% meme powered, built on Ink Chain." />
+  <meta name="theme-color" content="#0a0414" />
+  <meta property="og:title" content="INKY ($INKY) | The Memecoin Made of Pure Ink" />
+  <meta property="og:description" content="Splash. Create. Moon. INKY on Ink Chain, Kraken's Ethereum L2." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="INKY ($INKY) | The Memecoin Made of Pure Ink" />
+  <meta name="twitter:image" content="assets/og-image.jpg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Permanent+Marker&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-ink" id="cursorInk" aria-hidden="true"></div>
+
+  <!-- SVG symbol library -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-drop" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c1.2 3.4 7 8.2 7 13a7 7 0 0 1-14 0c0-4.8 5.8-9.6 7-13z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 2H22l-7.3 8.3L23.2 22h-6.8l-5.3-6.9L5 22H1.9l7.8-8.9L1.2 2H8l4.8 6.3L18.9 2zm-1.2 18h1.9L6.9 3.9H4.9L17.7 20z"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 3.3 18.7 20c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.7l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4.3z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h11v11H9zM4 15V4h11"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-bridge" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 17h18M5 17V9m14 8V9M5 11c3.5-4 10.5-4 14 0M9 17v-4m6 4v-4"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 7a2 2 0 0 1 2-2h13v4M3 7v11a2 2 0 0 0 2 2h15V9H5a2 2 0 0 1-2-2z"/><circle cx="16" cy="14.5" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/><path fill="currentColor" d="M8 8h8v8H8z" opacity=".5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 20V10m5.3 10V4m5.4 16v-7M20 20V7"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .7 3.2 2.4 3.6 5.2"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-1.3-1-1.7-1-2.8 0-.9.7-1.5 1.7-1.5H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.3" fill="currentColor"/><circle cx="10" cy="7" r="1.3" fill="currentColor"/><circle cx="14.5" cy="7" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 15 9 12c1-5 4-8.5 9.5-9.5C17.5 8 14 11 12 15z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 12H5.5l-2 3.5L7 15m5 0v3.5l-3.5 2L9 17M6 18l-2 2"/><circle cx="14.5" cy="9.5" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m14 4 6 6-8.5 8.5c-1 1-3.5 1.5-5.5 1.5.5-1 .3-2.4 1.3-3.5L14 4z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M12.5 5.5 18.5 11.5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-ink-logo" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8 4 8.5v7L12 22.2l8-6.7v-7L12 1.8zm0 3.1 5.3 4.4v5.4L12 19.1l-5.3-4.4V9.3L12 4.9z"/></symbol>
+  </svg>
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="INKY home">
+      <img src="assets/logo.webp" alt="" width="44" height="44" />
+      <span class="brand-word">INKY</span>
+      <span class="brand-tag">$INKY</span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="#culture"><span>01</span> Culture</a>
+      <a href="#splash"><span>02</span> Splash Lab</a>
+      <a href="#chain"><span>03</span> Ink Chain</a>
+      <a href="#contract"><span>04</span> Contract</a>
+    </nav>
+    <div class="top-actions">
+      <a class="icon-btn social-x" href="#" target="_blank" rel="noopener" aria-label="INKY on X" hidden><svg><use href="#i-x"/></svg></a>
+      <a class="icon-btn social-tg" href="#" target="_blank" rel="noopener" aria-label="INKY on Telegram" hidden><svg><use href="#i-tg"/></svg></a>
+      <a class="btn btn-ink btn-sm" href="#contract">Contract <svg><use href="#i-drop"/></svg></a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg class="m-open"><use href="#i-menu"/></svg><svg class="m-close"><use href="#i-close"/></svg></button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#culture"><span>01</span> Culture</a>
+    <a href="#splash"><span>02</span> Splash Lab</a>
+    <a href="#chain"><span>03</span> Ink Chain</a>
+    <a href="#contract"><span>04</span> Contract</a>
+    <a class="social-x" href="#" target="_blank" rel="noopener" hidden><span><svg><use href="#i-x"/></svg></span> X / Twitter</a>
+    <a class="social-tg" href="#" target="_blank" rel="noopener" hidden><span><svg><use href="#i-tg"/></svg></span> Telegram</a>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO: editorial poster split ============ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-poster">
+        <img class="hero-banner" src="assets/banner.webp" alt="INKY banner: a glossy purple ink-drop mascot splashing through violet ink, with the words INKY, The memecoin made of pure ink, Splash. Create. Moon." width="1792" height="1008" fetchpriority="high" />
+        <div class="hero-poster-glow" aria-hidden="true"></div>
+        <div class="hero-emblem">
+          <img src="assets/logo.webp" alt="INKY glossy purple ink-drop mascot with starry eyes" width="1408" height="1408" />
+        </div>
+        <div class="hero-sticker" aria-hidden="true">
+          <svg class="sticker-ring" viewBox="0 0 120 120"><defs><path id="ringPath" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><text><textPath href="#ringPath" textLength="272" lengthAdjust="spacing">PURE INK &#183; ON INK &#183; PURE INK &#183; ON INK &#183;</textPath></text></svg>
+          <svg class="sticker-drop"><use href="#i-drop"/></svg>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Ink Chain <span class="sep">/</span> Chain ID 57073 <span class="sep">/</span> Ethereum L2</p>
+        <h1 id="heroTitle" class="hero-title">
+          <span class="ht-small">The memecoin made of</span>
+          <span class="ht-big" data-text="PURE INK">PURE INK</span>
+        </h1>
+        <p class="hero-script">Splash. Create. Moon.</p>
+        <p class="hero-lead">Meet <strong>INKY</strong>, the glossy purple drop with stars in its eyes. One splash of ink, a whole lot of culture, and a community ready to paint the chain violet.</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-ink" href="#splash"><svg><use href="#i-brush"/></svg> Make a Splash</a>
+          <a class="btn btn-ghost" href="#chain">Explore Ink Chain <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost social-x" href="#" target="_blank" rel="noopener" hidden><svg><use href="#i-x"/></svg> Follow on X</a>
+        </div>
+
+        <div class="hero-ca glass">
+          <span class="ca-label">Contract</span>
+          <code class="ca-value" data-ca>TBA (Launching on Ink)</code>
+          <button class="copy-btn" data-copy-ca aria-label="Copy contract address"><svg><use href="#i-copy"/></svg><span>Copy</span></button>
+        </div>
+      </div>
+
+      <!-- ink drips -->
+      <svg class="drips" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0h1440v38c-60 0-70 52-104 52s-40-44-92-44-46 30-90 30-40-60-96-60-52 70-104 70-48-48-92-48-44 26-92 26-52-42-104-42-54 56-106 56-52-40-98-40-44 34-92 34-52-60-104-60-46 44-94 44-50-46-96-46-40 24-84 24-42-50-92-50V0z"/>
+      </svg>
+    </section>
+
+    <!-- ============ KINETIC MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>SPLASH</span><svg><use href="#i-drop"/></svg><span>CREATE</span><svg><use href="#i-drop"/></svg><span>MOON</span><svg><use href="#i-drop"/></svg><span class="outline">PURE INK ON INK</span><svg><use href="#i-drop"/></svg>
+        <span>SPLASH</span><svg><use href="#i-drop"/></svg><span>CREATE</span><svg><use href="#i-drop"/></svg><span>MOON</span><svg><use href="#i-drop"/></svg><span class="outline">PURE INK ON INK</span><svg><use href="#i-drop"/></svg>
+        <span>SPLASH</span><svg><use href="#i-drop"/></svg><span>CREATE</span><svg><use href="#i-drop"/></svg><span>MOON</span><svg><use href="#i-drop"/></svg><span class="outline">PURE INK ON INK</span><svg><use href="#i-drop"/></svg>
+        <span>SPLASH</span><svg><use href="#i-drop"/></svg><span>CREATE</span><svg><use href="#i-drop"/></svg><span>MOON</span><svg><use href="#i-drop"/></svg><span class="outline">PURE INK ON INK</span><svg><use href="#i-drop"/></svg>
+      </div>
+    </div>
+    <div class="marquee marquee-rev" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="script">Follow the ink.</span><span class="script">Join the splash.</span><span class="script">Follow the ink.</span><span class="script">Join the splash.</span><span class="script">Follow the ink.</span><span class="script">Join the splash.</span><span class="script">Follow the ink.</span><span class="script">Join the splash.</span><span class="script">Follow the ink.</span><span class="script">Join the splash.</span><span class="script">Follow the ink.</span><span class="script">Join the splash.</span>
+      </div>
+    </div>
+
+    <!-- ============ CULTURE: asymmetric bento ============ -->
+    <section class="culture" id="culture">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="sec-index">01 <span></span> Culture</p>
+          <h2 class="sec-title">Ink. Art. <em>Culture.</em></h2>
+          <p class="sec-sub">INKY is built on creativity and powered by memes. Three ideas, one splash.</p>
+        </div>
+
+        <div class="bento">
+          <article class="tile tile-feature reveal">
+            <div class="tile-art">
+              <img src="assets/logo.webp" alt="INKY mascot" loading="lazy" width="1408" height="1408" />
+              <svg class="splat" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 12c22 0 30 20 48 26s40 4 44 26-18 30-14 50 18 34 4 50-38 6-56 14-30 22-50 14-22-24-40-34S4 146 8 124s22-26 26-46S52 40 70 30s14-18 30-18z"/></svg>
+            </div>
+            <div class="tile-body">
+              <p class="tile-kicker">The mascot</p>
+              <h3>Born from a single drop.</h3>
+              <p>Glossy, violet and dripping with personality, INKY is the drop that never stops moving. Starry eyes on the prize, ink on every wall.</p>
+            </div>
+          </article>
+
+          <article class="tile tile-a reveal">
+            <div class="tile-icon"><svg><use href="#i-users"/></svg></div>
+            <p class="tile-num">A</p>
+            <h3>Community Driven</h3>
+            <p class="tile-accent">100% Meme Powered</p>
+            <p>No suits, no scripts. INKY moves with the people who splash, post, remix and meme.</p>
+          </article>
+
+          <article class="tile tile-b reveal">
+            <div class="tile-icon"><svg><use href="#i-palette"/></svg></div>
+            <p class="tile-num">B</p>
+            <h3>Built on Creativity</h3>
+            <p class="tile-accent">Ink. Art. Culture.</p>
+            <p>Street-art energy meets onchain culture. Every splash is a canvas for the community.</p>
+          </article>
+
+          <article class="tile tile-c reveal">
+            <div class="tile-icon"><svg><use href="#i-rocket"/></svg></div>
+            <p class="tile-num">C</p>
+            <h3>To the Moon and Beyond</h3>
+            <p class="tile-accent">Splash. Create. Moon.</p>
+            <div class="moon-orbit" aria-hidden="true"><span class="planet"></span><span class="sat"><svg><use href="#i-drop"/></svg></span></div>
+          </article>
+
+          <article class="tile tile-quote reveal">
+            <p class="quote-mark" aria-hidden="true">&#8220;</p>
+            <blockquote>Follow the ink.<br />Join the splash.</blockquote>
+            <p class="quote-by">&#8212; INKY, the memecoin made of pure ink</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SPLASH LAB: interactive canvas ============ -->
+    <section class="splash" id="splash">
+      <div class="wrap">
+        <div class="splash-grid">
+          <div class="splash-copy">
+            <p class="sec-index">02 <span></span> Splash Lab</p>
+            <h2 class="sec-title">Leave your <em>mark</em> in ink.</h2>
+            <p class="sec-sub">Click, tap or drag across the canvas to throw ink. Pick a shade, change the brush, and paint your own INKY masterpiece.</p>
+            <div class="tool-block">
+              <p class="tool-label">Ink color</p>
+              <div class="swatches" id="swatches" role="radiogroup" aria-label="Ink color">
+                <button class="swatch active" style="--c:#a855f7" data-color="#a855f7" aria-label="Violet" role="radio" aria-checked="true"></button>
+                <button class="swatch" style="--c:#d946ef" data-color="#d946ef" aria-label="Magenta" role="radio" aria-checked="false"></button>
+                <button class="swatch" style="--c:#7c3aed" data-color="#7c3aed" aria-label="Deep purple" role="radio" aria-checked="false"></button>
+                <button class="swatch" style="--c:#c4b5fd" data-color="#c4b5fd" aria-label="Lavender" role="radio" aria-checked="false"></button>
+                <button class="swatch" style="--c:#f5f3ff" data-color="#f5f3ff" aria-label="White ink" role="radio" aria-checked="false"></button>
+                <button class="swatch" style="--c:#22d3ee" data-color="#22d3ee" aria-label="Cyan" role="radio" aria-checked="false"></button>
+              </div>
+            </div>
+            <div class="tool-block">
+              <p class="tool-label">Brush size <span id="brushVal">34</span></p>
+              <input type="range" id="brush" min="10" max="90" value="34" aria-label="Brush size" />
+            </div>
+            <div class="tool-actions">
+              <button class="btn btn-ink" id="randomSplash"><svg><use href="#i-drop"/></svg> Random Splash</button>
+              <button class="btn btn-ghost" id="clearCanvas"><svg><use href="#i-trash"/></svg> Clear</button>
+            </div>
+            <p class="splash-count">Splashes thrown: <strong id="splashCount">0</strong></p>
+          </div>
+
+          <div class="canvas-frame glass">
+            <div class="canvas-bar"><span></span><span></span><span></span><p>inky_splash_lab.ink</p></div>
+            <div class="canvas-stage" id="stage">
+              <canvas id="inkCanvas" aria-label="Interactive ink splash canvas"></canvas>
+              <div class="canvas-hint" id="canvasHint"><svg><use href="#i-brush"/></svg> Click or drag to splash</div>
+              <img class="canvas-mascot" src="assets/logo.webp" alt="" aria-hidden="true" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INK CHAIN HUB ============ -->
+    <section class="chain" id="chain">
+      <div class="wrap">
+        <div class="sec-head sec-head-row">
+          <div>
+            <p class="sec-index">03 <span></span> Ink Chain</p>
+            <h2 class="sec-title">Pure ink, <em>on Ink.</em></h2>
+          </div>
+          <p class="sec-sub">Ink is an Ethereum Layer 2 built on the OP Stack and part of the Superchain, incubated by Kraken. INKY launches here.</p>
+        </div>
+
+        <div class="chain-grid">
+          <article class="chain-card chain-net glass reveal">
+            <div class="chain-card-head">
+              <div class="chain-logo"><svg><use href="#i-ink-logo"/></svg></div>
+              <div><h3>Ink Mainnet</h3><p>Network details</p></div>
+            </div>
+            <dl class="net-list">
+              <div><dt>Network name</dt><dd><code>Ink</code><button class="mini-copy" data-copy="Ink" aria-label="Copy network name"><svg><use href="#i-copy"/></svg></button></dd></div>
+              <div><dt>Chain ID</dt><dd><code>57073</code><button class="mini-copy" data-copy="57073" aria-label="Copy chain ID"><svg><use href="#i-copy"/></svg></button></dd></div>
+              <div><dt>RPC URL</dt><dd><code>https://rpc-gel.inkonchain.com</code><button class="mini-copy" data-copy="https://rpc-gel.inkonchain.com" aria-label="Copy RPC URL"><svg><use href="#i-copy"/></svg></button></dd></div>
+              <div><dt>Currency</dt><dd><code>ETH</code><button class="mini-copy" data-copy="ETH" aria-label="Copy currency symbol"><svg><use href="#i-copy"/></svg></button></dd></div>
+              <div><dt>Explorer</dt><dd><code>https://explorer.inkonchain.com</code><button class="mini-copy" data-copy="https://explorer.inkonchain.com" aria-label="Copy explorer URL"><svg><use href="#i-copy"/></svg></button></dd></div>
+            </dl>
+            <button class="btn btn-ink btn-block" id="addNetwork"><svg><use href="#i-wallet"/></svg> Add Ink to Wallet</button>
+            <p class="net-status" id="netStatus" role="status"></p>
+          </article>
+
+          <div class="chain-links">
+            <a class="link-tile reveal" href="https://inkonchain.com/bridge" target="_blank" rel="noopener" data-bridge>
+              <div class="link-icon"><svg><use href="#i-bridge"/></svg></div>
+              <div><h3>Ink Bridge</h3><p>Move ETH and tokens from Ethereum to Ink.</p></div>
+              <svg class="link-arrow"><use href="#i-ext"/></svg>
+            </a>
+            <a class="link-tile reveal" href="https://explorer.inkonchain.com" target="_blank" rel="noopener" data-explorer>
+              <div class="link-icon"><svg><use href="#i-scan"/></svg></div>
+              <div><h3>Ink Explorer</h3><p>Verify contracts and transactions on Ink.</p></div>
+              <svg class="link-arrow"><use href="#i-ext"/></svg>
+            </a>
+            <a class="link-tile reveal" href="https://dexscreener.com/ink" target="_blank" rel="noopener" data-dex>
+              <div class="link-icon"><svg><use href="#i-chart"/></svg></div>
+              <div><h3>DexScreener</h3><p>Live charts for tokens on Ink.</p></div>
+              <svg class="link-arrow"><use href="#i-ext"/></svg>
+            </a>
+            <a class="link-tile reveal" href="https://inkonchain.com" target="_blank" rel="noopener">
+              <div class="link-icon"><svg><use href="#i-ink-logo"/></svg></div>
+              <div><h3>About Ink</h3><p>Learn more about the Ink network.</p></div>
+              <svg class="link-arrow"><use href="#i-ext"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="reveal"><span class="step-n">1</span><h3>Bridge</h3><p>Bring ETH over to Ink with the official Ink Bridge.</p></li>
+          <li class="reveal"><span class="step-n">2</span><h3>Add the network</h3><p>Add Ink (Chain ID 57073) to your wallet in one click.</p></li>
+          <li class="reveal"><span class="step-n">3</span><h3>Verify the CA</h3><p>Only use the contract address published on this site and official INKY channels.</p></li>
+          <li class="reveal"><span class="step-n">4</span><h3>Join the splash</h3><p>Follow the ink, share the memes, and create with the community.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTRACT ============ -->
+    <section class="contract" id="contract">
+      <div class="wrap">
+        <div class="contract-card glass reveal">
+          <svg class="contract-splat" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 12c22 0 30 20 48 26s40 4 44 26-18 30-14 50 18 34 4 50-38 6-56 14-30 22-50 14-22-24-40-34S4 146 8 124s22-26 26-46S52 40 70 30s14-18 30-18z"/></svg>
+          <div class="contract-left">
+            <p class="sec-index">04 <span></span> Contract</p>
+            <h2 class="sec-title">The official <em>$INKY</em> contract.</h2>
+            <p class="sec-sub">INKY launches on Ink Chain. Always double-check the address here before you trade.</p>
+            <div class="badges">
+              <span class="badge"><svg><use href="#i-ink-logo"/></svg> Ink Chain</span>
+              <span class="badge">Chain ID 57073</span>
+              <span class="badge">$INKY</span>
+            </div>
+          </div>
+          <div class="contract-right">
+            <div class="ca-box">
+              <span class="ca-label">Contract address (CA)</span>
+              <code class="ca-big" data-ca>TBA (Launching on Ink)</code>
+              <button class="btn btn-ink" data-copy-ca><svg><use href="#i-copy"/></svg> <span>Copy CA</span></button>
+            </div>
+            <div class="contract-links">
+              <a class="btn btn-ghost" href="https://explorer.inkonchain.com" target="_blank" rel="noopener" data-explorer><svg><use href="#i-scan"/></svg> Explorer</a>
+              <a class="btn btn-ghost" href="https://dexscreener.com/ink" target="_blank" rel="noopener" data-dex><svg><use href="#i-chart"/></svg> Chart</a>
+              <a class="btn btn-ghost" href="https://inkonchain.com/bridge" target="_blank" rel="noopener" data-bridge><svg><use href="#i-bridge"/></svg> Bridge</a>
+              <a class="btn btn-ghost social-x" href="#" target="_blank" rel="noopener" hidden><svg><use href="#i-x"/></svg> X</a>
+              <a class="btn btn-ghost social-tg" href="#" target="_blank" rel="noopener" hidden><svg><use href="#i-tg"/></svg> Telegram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <svg class="footer-drips" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V22c50 0 60-18 110-18s60 30 120 30 70-26 130-26 60 22 120 22 70-30 130-30 60 26 120 26 70-22 130-22 60 18 120 18 70-24 130-24 70 20 130 20 60-14 100-14v56z"/></svg>
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <img src="assets/logo.webp" alt="INKY logo" width="64" height="64" loading="lazy" />
+        <div><strong>INKY</strong><span>$INKY &#183; The memecoin made of pure ink</span></div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#culture">Culture</a>
+        <a href="#splash">Splash Lab</a>
+        <a href="#chain">Ink Chain</a>
+        <a href="#contract">Contract</a>
+        <a class="social-x" href="#" target="_blank" rel="noopener" hidden>X</a>
+        <a class="social-tg" href="#" target="_blank" rel="noopener" hidden>Telegram</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>$INKY is a meme coin with no intrinsic value or expectation of financial return. For entertainment only.</p>
+      <p>Splash. Create. Moon.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><svg><use href="#i-check"/></svg><span></span></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
